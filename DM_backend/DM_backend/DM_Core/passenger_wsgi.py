@@ -1,0 +1,1 @@
+from DM_Core.wsgi import application
